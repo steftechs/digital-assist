@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Assist | Nyahururu Tech Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .slide { display: none; }
+        .slide.active { display: block; animation: fade 1s; }
+        @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <nav class="bg-white shadow-md sticky top-0 z-50 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-black text-blue-900">DIGITAL ASSIST</h1>
+            <div class="hidden md:flex space-x-6 font-bold">
+                <a href="index.html" class="text-blue-600">Home</a>
+                <a href="services.html" class="hover:text-blue-600">Services</a>
+                <a href="it-support.html" class="hover:text-blue-600">IT Support</a>
+                <a href="contact.html" class="hover:text-blue-600">Contact</a>
+            </div>
+            <a href="https://wa.me/254711489538" class="bg-green-600 text-white px-4 py-2 rounded-lg font-bold">WhatsApp</a>
+        </div>
+    </nav>
+
+    <section class="bg-blue-900 py-20 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div id="slider" class="bg-white rounded-3xl p-12 shadow-2xl min-h-[400px] flex items-center justify-center">
+                <div class="slide active">
+                    <i class="fas fa-file-invoice-dollar text-6xl text-blue-600 mb-6"></i>
+                    <h2 class="text-3xl font-bold">KRA & Tax Returns</h2>
+                    <p class="text-slate-600 mt-4 text-lg">Fast Nil returns and P9 processing starting from 150/=.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-tools text-6xl text-orange-500 mb-6"></i>
+                    <h2 class="text-3xl font-bold">Hardware Repair</h2>
+                    <p class="text-slate-600 mt-4 text-lg">Expert laptop servicing and part replacements.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-landmark text-6xl text-indigo-600 mb-6"></i>
+                    <h2 class="text-3xl font-bold">eCitizen Services</h2>
+                    <p class="text-slate-600 mt-4 text-lg">Passports, Good Conduct, and NTSA support.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-wifi text-6xl text-cyan-500 mb-6"></i>
+                    <h2 class="text-3xl font-bold">Network Setup</h2>
+                    <p class="text-slate-600 mt-4 text-lg">Reliable WiFi and LAN troubleshooting for offices.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-save text-6xl text-purple-600 mb-6"></i>
+                    <h2 class="text-3xl font-bold">Software Solutions</h2>
+                    <p class="text-slate-600 mt-4 text-lg">Windows 10/11 and Professional Suite installations.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-print text-6xl text-slate-700 mb-6"></i>
+                    <h2 class="text-3xl font-bold">Cyber Services</h2>
+                    <p class="text-slate-600 mt-4 text-lg">High-speed browsing and quality color printing.</p>
+                </div>
+                <div class="slide">
+                    <i class="fas fa-shield-alt text-6xl text-green-600 mb-6"></i>
+                    <h2 class="text-3xl font-bold">Data Security</h2>
+                    <p class="text-slate-600 mt-4 text-lg">100% Confidentiality at KCB Roundabout.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="p-8 text-center text-slate-500">
+        📍 Nyahururu Town, Near KCB Bank | 📞 0711489538
+    </footer>
+
+    <script>
+        let idx = 0;
+        const slides = document.querySelectorAll('.slide');
+        function cycle() {
+            slides.forEach(s => s.classList.remove('active'));
+            idx = (idx + 1) % slides.length;
+            slides[idx].classList.add('active');
+            setTimeout(cycle, 4000);
+        }
+        cycle();
+    </script>
+</body>
+</html>
